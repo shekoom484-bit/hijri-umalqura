@@ -1,3 +1,5 @@
+[![CI](https://github.com/shekoom484-bit/hijri-umalqura/actions/workflows/ci.yml/badge.svg)](https://github.com/shekoom484-bit/hijri-umalqura/actions/workflows/ci.yml)
+
 # hijri-umalqura — التقويم الهجري (أم القرى) في الاتجاهين
 
 **English summary:** Umm al-Qura Hijri ↔ Gregorian conversion, the calendar Saudi Arabia actually uses. Two-way conversion, Arabic month names, month length read from the calendar data instead of a formula, and formatting in Arabic-Indic or Latin digits. No dependencies; it uses the `islamic-umalqura` calendar that ships with the runtime's ICU, so the data is the official one, not an arithmetic approximation. 10 tests, including a 400-day round trip.
